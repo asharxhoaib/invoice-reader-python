@@ -1,0 +1,71 @@
+[project]
+name = "invoice-reader-python"
+version = "1.0.0"
+description = "AI-powered invoice parsing API: OCR + GPT-4o Vision structured extraction"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Invoice Reader Team" }]
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "sqlalchemy[asyncio]>=2.0.36",
+    "asyncpg>=0.30.0",
+    "greenlet>=3.1.0",
+    "alembic>=1.14.0",
+    "redis>=5.2.0",
+    "celery>=5.4.0",
+    "httpx>=0.28.0",
+    "python-multipart>=0.0.12",
+    "openai>=1.57.0",
+    "pdfplumber>=0.11.0",
+    "pdf2image>=1.17.0",
+    "pytesseract>=0.3.13",
+    "pillow>=11.0.0",
+    "openpyxl>=3.1.5",
+    "python-json-logger>=3.2.0",
+]
+
+[project.optional-dependencies]
+storage = ["boto3>=1.35.0"]
+dev = [
+    "pytest>=8.3.0",
+    "pytest-asyncio>=0.24.0",
+    "pytest-cov>=6.0.0",
+    "httpx>=0.28.0",
+    "ruff>=0.8.0",
+    "aiosqlite>=0.20.0",
+    "fakeredis>=2.26.0",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*", "workers*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests", "workers"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "UP", "B", "C4", "SIM", "ASYNC"]
+ignore = ["B008", "N818"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["src", "workers"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+filterwarnings = ["ignore::DeprecationWarning"]
+
+[tool.coverage.run]
+source = ["src"]
+omit = ["src/main.py", "alembic/*", "workers/celery_app.py"]

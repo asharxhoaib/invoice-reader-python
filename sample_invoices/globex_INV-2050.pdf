@@ -1,0 +1,65 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 5 0 R >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 521 >>
+stream
+BT
+/F1 11 Tf
+12 TL
+72 760 Td
+(Globex Corporation) Tj
+T*
+(500 Tech Park, San Jose, CA 95110) Tj
+T*
+() Tj
+T*
+(INVOICE  #INV-2050) Tj
+T*
+(Date: 2026-03-01) Tj
+T*
+(Due: 2026-03-31) Tj
+T*
+() Tj
+T*
+(Item                         Quantity   Price     Line Total) Tj
+T*
+(Cloud Hosting \(monthly\)             1   300.00        300.00) Tj
+T*
+(Support Plan                        1   150.00        150.00) Tj
+T*
+() Tj
+T*
+(Subtotal: 450.00) Tj
+T*
+(VAT \(10%\): 45.00) Tj
+T*
+(Total Due: 495.00 EUR) Tj
+T*
+(Terms: Due on receipt) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000813 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+910
+%%EOF
